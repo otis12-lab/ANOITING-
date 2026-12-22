@@ -1,0 +1,7 @@
+.git
+.env
+**/.env
+**/node_modules
+backend/orders.json
+backend/orders.json.tmp
+npm-debug.log
